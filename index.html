@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#000000" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <title>Карман — личные финансы</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./apple.png" />
+    <link rel="icon" href="./icon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header></header>
+      <main></main>
+    </div>
+    <nav aria-label="Разделы"></nav>
+    <dialog aria-labelledby="heading">
+      <form>
+        <div class="grip"></div>
+        <div id="sheet"></div>
+        <p role="alert"></p>
+      </form>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <script src="icons.js"></script>
+    <script src="model.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
